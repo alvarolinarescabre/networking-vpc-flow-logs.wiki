@@ -287,8 +287,8 @@ fields srcaddr, dstaddr, bytes
 Este es el punto donde Flow Logs demuestra su valor práctico real. Diagnosticar si un fallo de conectividad viene del Security Group o de la NACL suele requerir pruebas manuales de `curl`/`ping` y razonamiento. **Con Flow Logs, la respuesta está directamente en el log:**
 
 ```
-fields @timestamp, srcaddr, dstport, action, log-status
-| filter dstport = 22
+fields @timestamp, srcAddr, dstPort, action, logStatus
+| filter dstPort = 22
 | sort @timestamp desc
 ```
 
